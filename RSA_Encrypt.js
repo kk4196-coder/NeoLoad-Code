@@ -1,3 +1,4 @@
+// RSA Password Encryption and Base64 Encoding
 var pass = context.variableManager.getValue("LIMS_PWD");
 // Public key boundaries: Left = -----BEGIN PUBLIC KEY----- | Right = -----END PUBLIC KEY-----
 var pubKeyPEM = context.variableManager.getValue("c_publicKey");
