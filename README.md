@@ -1,4 +1,4 @@
-# NeoLoad JavaScript Scripts
+# NeoLoad - Custom JavaScript
 
 This repository contains JavaScript examples intended for use with NeoLoad. The scripts use NeoLoad's `context` and `logger` objects and may also rely on Java classes available in the NeoLoad scripting environment. Review and configure variable names and environment-specific values before using them in a test.
 
